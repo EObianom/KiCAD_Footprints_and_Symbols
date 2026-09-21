@@ -7,7 +7,7 @@
 		(at 0 -2.1 0)
 		(unlocked yes)
 		(layer "F.SilkS")
-		(uuid "3fd7d8de-0b7b-42ff-b998-1472744c3b90")
+		(uuid "3a6ca5a7-ccf7-4bb4-9499-0df62683ad24")
 		(effects
 			(font
 				(size 1 1)
@@ -19,7 +19,7 @@
 		(at 0 1 0)
 		(unlocked yes)
 		(layer "F.Fab")
-		(uuid "62f31b81-df6a-439a-a3fd-44c4a1f105ca")
+		(uuid "3ddc9ee5-a056-48d8-ba9c-f376919ccbd9")
 		(effects
 			(font
 				(size 1 1)
@@ -32,7 +32,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "83a2d32b-e0f2-4c75-a8db-444f40d521c7")
+		(uuid "45eb29e1-6b3c-434b-afda-2a8bbf003f07")
 		(effects
 			(font
 				(size 1 1)
@@ -45,7 +45,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "1dd0ac59-b8c4-4fc6-bffa-4abfacacf754")
+		(uuid "ba299219-0560-47e2-9bc2-f109fdf5d10f")
 		(effects
 			(font
 				(size 1 1)
@@ -63,7 +63,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "8d1b2a9a-5315-4062-b599-61abcc8c0b2c")
+		(uuid "c398d657-30ad-41cc-994f-a462c54927b3")
 	)
 	(fp_line
 		(start 0.665 -1.12)
@@ -73,7 +73,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "ea25e5b0-7945-4455-bcc5-3b48dad50d7b")
+		(uuid "6bb88869-ad0c-4880-bbe1-24f193238138")
 	)
 	(fp_circle
 		(center -0.83 -1.1)
@@ -84,7 +84,7 @@
 		)
 		(fill no)
 		(layer "F.SilkS")
-		(uuid "86b630d0-d74e-466b-bf57-b50063756af5")
+		(uuid "6a0432d8-3e55-4756-9cc9-9315721394de")
 	)
 	(fp_rect
 		(start -0.78 -1.25)
@@ -95,7 +95,7 @@
 		)
 		(fill no)
 		(layer "F.CrtYd")
-		(uuid "cd8b1cf5-0d2f-4828-8325-27383bcd9231")
+		(uuid "fd14f797-912d-4348-93ce-af577fd37bbb")
 	)
 	(fp_rect
 		(start -0.625 -1.07)
@@ -106,13 +106,13 @@
 		)
 		(fill no)
 		(layer "F.Fab")
-		(uuid "169aad2a-7816-4435-8e0b-fc4d1c1cf011")
+		(uuid "3f88e4e7-454e-4f97-bf08-e5b2487cdbd3")
 	)
 	(fp_text user "${REFERENCE}"
 		(at 0 2.5 0)
 		(unlocked yes)
 		(layer "F.Fab")
-		(uuid "eed6708b-32f5-43cd-a43b-91c47d45c329")
+		(uuid "60ab1adf-c2ae-48a4-8416-859777863296")
 		(effects
 			(font
 				(size 1 1)
@@ -127,7 +127,7 @@
 		(solder_mask_margin 0.1016)
 		(solder_paste_margin 0)
 		(thermal_bridge_angle 0)
-		(uuid "fad64b93-874c-469b-a056-49ab1111824f")
+		(uuid "7c9a19a6-976d-4b04-8e60-72dee1d80dfe")
 	)
 	(pad "2" smd rect
 		(at -0.475 -0.05)
@@ -136,7 +136,7 @@
 		(solder_mask_margin 0.1016)
 		(solder_paste_margin 0)
 		(thermal_bridge_angle 0)
-		(uuid "bbde03be-83cc-4f7e-8cb1-d17a036bbda5")
+		(uuid "0d7cadb0-c298-4bc3-b4e6-846c4591bfb9")
 	)
 	(pad "3" smd rect
 		(at -0.47 0.61 180)
@@ -145,7 +145,7 @@
 		(solder_mask_margin 0.1016)
 		(solder_paste_margin 0)
 		(thermal_bridge_angle 0)
-		(uuid "393fe1e9-186a-4bea-a370-4dfb928e84bf")
+		(uuid "bb70e858-1df1-48ed-b50f-fa612756a92e")
 	)
 	(pad "4" smd rect
 		(at 0.515 0.61 180)
@@ -154,7 +154,7 @@
 		(solder_mask_margin 0.1016)
 		(solder_paste_margin 0)
 		(thermal_bridge_angle 0)
-		(uuid "cefe1050-84e7-48c3-adc6-11cfbe31cc9e")
+		(uuid "af85e91c-9942-4d67-92a9-648e148a56c8")
 	)
 	(pad "5" smd rect
 		(at 0.515 -0.05 180)
@@ -163,7 +163,7 @@
 		(solder_mask_margin 0.1016)
 		(solder_paste_margin 0)
 		(thermal_bridge_angle 0)
-		(uuid "dc9b2342-ee5e-4119-981c-0c5560aafc22")
+		(uuid "8f9ba895-caf9-4358-a817-d8632fcb1da2")
 	)
 	(pad "6" smd rect
 		(at 0.515 -0.71)
@@ -172,7 +172,18 @@
 		(solder_mask_margin 0.1016)
 		(solder_paste_margin 0)
 		(thermal_bridge_angle 0)
-		(uuid "be0592f1-1021-4fea-ac55-3156871f9e91")
+		(uuid "056c57ae-c0a9-43a0-8ebe-0768fe06bb6d")
 	)
 	(embedded_fonts no)
+	(model "C:/Users/E.Obianom/Documents/KiCAD_Footprints_and_Symbols/3D_Models/DC2337J5020AHF.STEP"
+		(offset
+			(xyz 0 0 0.25)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 -0 -90)
+		)
+	)
 )
