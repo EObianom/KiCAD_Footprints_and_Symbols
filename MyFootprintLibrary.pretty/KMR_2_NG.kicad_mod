@@ -1,0 +1,162 @@
+(footprint "KMR_2_NG"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "kmr4")
+	(tags "Switch")
+	(property "Reference" "REF**"
+		(at -0.01 -2.36 0)
+		(layer "F.SilkS")
+		(uuid "8b32230b-6ee4-4c44-b119-0308f4a0de4d")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Value" "KMR_2_NG"
+		(at -0.4066 -0.03297 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "e863f388-6a04-4bbd-8485-94b1f1ab506b")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5e7ff44f-3a1f-45ee-b86d-bff8b8590209")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "da6f3485-d661-4d28-a1a2-443536501458")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -1.3 -1.4)
+		(end 1.3 -1.4)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "aeb006e0-2bfe-4915-b51c-616c1b3e8d21")
+	)
+	(fp_line
+		(start -1.3 1.4)
+		(end 1.3 1.4)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "58bd72ee-9f34-4b74-9d36-577999ebb18f")
+	)
+	(fp_line
+		(start -2.1 -1.4)
+		(end 2.1 -1.4)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "bf7e13f7-df69-41b6-8e64-38db9710452a")
+	)
+	(fp_line
+		(start -2.1 1.4)
+		(end -2.1 -1.4)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "ea7e027e-816b-4558-a66d-12dd3377aec1")
+	)
+	(fp_line
+		(start 2.1 -1.4)
+		(end 2.1 1.4)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "e036d255-1c51-4313-bea7-8169c3b1ad03")
+	)
+	(fp_line
+		(start 2.1 1.4)
+		(end -2.1 1.4)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "af157b5d-c61a-4139-84f8-1dd83e6243e2")
+	)
+	(fp_text user "${REFERENCE}"
+		(at -0.4066 -0.03297 0)
+		(layer "F.Fab")
+		(uuid "eeffede4-fbc1-48ce-850f-c684fc7712f3")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at 2.05 -0.8)
+		(size 0.9 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "59f0400a-a89a-4031-b1da-4593bfe9560b")
+	)
+	(pad "2" smd rect
+		(at 2.05 0.8)
+		(size 0.9 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "ca1fc192-2922-45ac-8426-7274c34abc67")
+	)
+	(pad "3" smd rect
+		(at -2.05 0.8)
+		(size 0.9 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "09b245df-3aa8-4d81-892b-f698e580f300")
+	)
+	(pad "4" smd rect
+		(at -2.05 -0.8)
+		(size 0.9 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "e4d2b1a5-d219-4f72-ad2e-48b6396ef2d0")
+	)
+	(embedded_fonts no)
+	(model "C:/Users/E.Obianom/Documents/KiCAD_Footprints_and_Symbols/3D_Models/KMR441GULCLFS.stp"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 0 0)
+		)
+	)
+)
