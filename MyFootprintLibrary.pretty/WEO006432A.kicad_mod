@@ -7,7 +7,7 @@
 		(at 0 0 0)
 		(unlocked yes)
 		(layer "F.Fab")
-		(uuid "ecdc185e-8c1e-44f6-9572-ba2036cb2a54")
+		(uuid "37f53afb-2a40-4b6b-8a75-410ce8f6a2d8")
 		(effects
 			(font
 				(size 1 1)
@@ -20,7 +20,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "74954b4b-9f29-4855-a038-2ec01f0c18c8")
+		(uuid "41527292-e36c-4f24-be2a-6c12f69bc073")
 		(effects
 			(font
 				(size 1 1)
@@ -33,7 +33,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "6523b76f-eac3-4359-8d11-7f37e6fa23a3")
+		(uuid "67c1f8f1-f60a-44f4-9f7d-fb33488693a5")
 		(effects
 			(font
 				(size 1 1)
@@ -45,7 +45,7 @@
 		(at 0 5.22 0)
 		(unlocked yes)
 		(layer "F.SilkS")
-		(uuid "f94a40ae-d46e-410b-b3fd-a50dd7b7b7b0")
+		(uuid "47987c7a-bf81-4021-9f2e-aa0f830bf08b")
 		(effects
 			(font
 				(size 1 1)
@@ -53,7 +53,7 @@
 			)
 		)
 	)
-	(attr through_hole)
+	(attr smd)
 	(duplicate_pad_numbers_are_jumpers no)
 	(fp_rect
 		(start -7.25 -5.8)
