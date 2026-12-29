@@ -1,0 +1,116 @@
+(footprint "304-108 horizontal"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -0.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "391c2da1-4386-49b6-a35f-09e1ee493daa")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "304-108 horizontal"
+		(at 0 1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "3a504aa6-b470-41b1-9e2f-63297c7556b9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "file://C:\\Users\\E.Obianom\\Downloads\\304-108-datasheet.pdf"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "189043b7-cb81-4a98-b19b-f5918836f0a1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "This is for the horizontal position of the motor."
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3f4c7eb3-0276-4090-9db4-e84c5a9c6a1b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -2.75 -6.5)
+		(end 2.75 6.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "69d2ed6c-06d0-423a-af27-fc3ab57dba11")
+	)
+	(fp_rect
+		(start -2.8 -6.6)
+		(end 2.8 6.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "aeea10a7-0b90-4a45-a9b6-aeddd5859c09")
+	)
+	(fp_rect
+		(start -2.75 -6.5)
+		(end 2.75 2.4)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "728c0088-3efa-414b-a3d9-f67fd15a545c")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 2.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "6927569c-a4b6-446f-8e1d-85f3fb958880")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -1.21 -3.5)
+		(size 1.5 3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "965c83c1-d766-40ac-a10f-6ef60335452b")
+	)
+	(pad "2" smd rect
+		(at 1.19 -3.5)
+		(size 1.5 3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "c959d3bf-dd45-492a-b155-8df0724a3046")
+	)
+	(embedded_fonts no)
+)
